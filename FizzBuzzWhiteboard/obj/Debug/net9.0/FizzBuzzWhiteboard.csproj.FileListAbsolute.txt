@@ -1,0 +1,14 @@
+C:\Users\Alexi\Repos\FizzBuzzWhiteboard\FizzBuzzWhiteboard\bin\Debug\net9.0\FizzBuzzWhiteboard.exe
+C:\Users\Alexi\Repos\FizzBuzzWhiteboard\FizzBuzzWhiteboard\bin\Debug\net9.0\FizzBuzzWhiteboard.deps.json
+C:\Users\Alexi\Repos\FizzBuzzWhiteboard\FizzBuzzWhiteboard\bin\Debug\net9.0\FizzBuzzWhiteboard.runtimeconfig.json
+C:\Users\Alexi\Repos\FizzBuzzWhiteboard\FizzBuzzWhiteboard\bin\Debug\net9.0\FizzBuzzWhiteboard.dll
+C:\Users\Alexi\Repos\FizzBuzzWhiteboard\FizzBuzzWhiteboard\bin\Debug\net9.0\FizzBuzzWhiteboard.pdb
+C:\Users\Alexi\Repos\FizzBuzzWhiteboard\FizzBuzzWhiteboard\obj\Debug\net9.0\FizzBuzzWhiteboard.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alexi\Repos\FizzBuzzWhiteboard\FizzBuzzWhiteboard\obj\Debug\net9.0\FizzBuzzWhiteboard.AssemblyInfoInputs.cache
+C:\Users\Alexi\Repos\FizzBuzzWhiteboard\FizzBuzzWhiteboard\obj\Debug\net9.0\FizzBuzzWhiteboard.AssemblyInfo.cs
+C:\Users\Alexi\Repos\FizzBuzzWhiteboard\FizzBuzzWhiteboard\obj\Debug\net9.0\FizzBuzzWhiteboard.csproj.CoreCompileInputs.cache
+C:\Users\Alexi\Repos\FizzBuzzWhiteboard\FizzBuzzWhiteboard\obj\Debug\net9.0\FizzBuzzWhiteboard.dll
+C:\Users\Alexi\Repos\FizzBuzzWhiteboard\FizzBuzzWhiteboard\obj\Debug\net9.0\refint\FizzBuzzWhiteboard.dll
+C:\Users\Alexi\Repos\FizzBuzzWhiteboard\FizzBuzzWhiteboard\obj\Debug\net9.0\FizzBuzzWhiteboard.pdb
+C:\Users\Alexi\Repos\FizzBuzzWhiteboard\FizzBuzzWhiteboard\obj\Debug\net9.0\FizzBuzzWhiteboard.genruntimeconfig.cache
+C:\Users\Alexi\Repos\FizzBuzzWhiteboard\FizzBuzzWhiteboard\obj\Debug\net9.0\ref\FizzBuzzWhiteboard.dll
